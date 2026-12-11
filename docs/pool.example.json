@@ -1,0 +1,104 @@
+{
+  "accounts": [
+    {
+      "email": "example1@example.com",
+      "batch": 1,
+      "storage_state": "docs/example1/storage_state.json",
+      "profile_dir": "profiles/example1",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example2@example.com",
+      "batch": 1,
+      "storage_state": "docs/example2/storage_state.json",
+      "profile_dir": "profiles/example2",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example3@example.com",
+      "batch": 1,
+      "storage_state": "docs/example3/storage_state.json",
+      "profile_dir": "profiles/example3",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example4@example.com",
+      "batch": 1,
+      "storage_state": "docs/example4/storage_state.json",
+      "profile_dir": "profiles/example4",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example5@example.com",
+      "batch": 1,
+      "storage_state": "docs/example5/storage_state.json",
+      "profile_dir": "profiles/example5",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example6@example.com",
+      "batch": 2,
+      "storage_state": "docs/example6/storage_state.json",
+      "profile_dir": "profiles/example6",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example7@example.com",
+      "batch": 2,
+      "storage_state": "docs/example7/storage_state.json",
+      "profile_dir": "profiles/example7",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example8@example.com",
+      "batch": 2,
+      "storage_state": "docs/example8/storage_state.json",
+      "profile_dir": "profiles/example8",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example9@example.com",
+      "batch": 2,
+      "storage_state": "docs/example9/storage_state.json",
+      "profile_dir": "profiles/example9",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    },
+    {
+      "email": "example10@example.com",
+      "batch": 2,
+      "storage_state": "docs/example10/storage_state.json",
+      "profile_dir": "profiles/example10",
+      "status": "healthy",
+      "last_limit_at": null,
+      "cooldown_until": null,
+      "last_limit_reason": null
+    }
+  ]
+}
